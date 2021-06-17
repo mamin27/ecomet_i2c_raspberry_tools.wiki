@@ -10,4 +10,4 @@
    * Electromagnetic compatible (EMC)
    * Connect to GPIO port at Raspberry pi (tested RP 3+)
 
-![mini_hub v1.1](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/i2c_pkg/platform_pkg/wiki/_support/boards/hub_mini.png)
+![mini_hub v1.1](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/i2c_pkg/platform_pkg/wiki/_support_boards/hub_mini.png)
