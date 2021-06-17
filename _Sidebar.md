@@ -1,2 +1,2 @@
-* ## [Home](wiki)
-* ### [Support Boards](_support_boards)
+* # [Home](Home)
+  * ### [Support Boards](_support_boards)
