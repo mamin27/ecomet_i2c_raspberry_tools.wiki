@@ -1,0 +1,1 @@
+![mini_hub v1.1](ecomet_i2c_raspberry_tools/i2c_pkg/platform_pkg/wiki/hub_mini.png)
