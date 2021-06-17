@@ -8,8 +8,7 @@ From customers I still need the cooperation to certification process so you woul
 * Note:
 If you want to test the boards with communication (i2c) cable longer then 20 cm you will get only connectors and cable you have to prepare by yourself under description. 
 
-### Support Boards
-
+#### [Support Boards](_support_boards)
 
 
 ### I2C Boards
