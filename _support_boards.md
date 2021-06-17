@@ -1,1 +1,1 @@
-![mini_hub v1.1](https://github.com/mamin27/ecomet_i2c_raspberry_tools/tree/master/i2c_pkg/platform_pkg/wiki/hub_mini.png)
+![mini_hub v1.1](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/i2c_pkg/platform_pkg/wiki/hub_mini.png)
