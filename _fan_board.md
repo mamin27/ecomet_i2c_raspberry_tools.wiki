@@ -28,3 +28,5 @@
    * Electromagnetic compatible (EMC)
 
 ![mini_hub v1.1](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/i2c_pkg/platform_pkg/wiki/_i2c_boards/_fan_board/fan_driver.png)
+
+[Picture Zoom](_fan_board_z)
