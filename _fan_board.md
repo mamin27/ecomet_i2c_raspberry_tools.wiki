@@ -6,7 +6,7 @@
       * Connecting to Raspberry Pi by mini_hub board (long range I2C connector)
       * Power supply for fan:
         * from Raspberry pi (step up voltage convertor) and set internal VPP (iVPP) by trimmer from 5 - 24V (max 1A slow fuse)
-          measure voltage at probe J7 or between GND & VPP test pins at the PCB
+           * measure voltage at probe J7 or between GND & VPP test pins at the PCB
         * external Power supply connected to Port X2. Pushing connector into X2 will set off internal step-up convertor
       * FAN connects into connector J4, it is designed to 4 pin FAN with tachometer
       * 2 probes for measure current:
