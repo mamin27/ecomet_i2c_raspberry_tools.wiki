@@ -1,4 +1,4 @@
-### Fan Driver Board
+### Fan Driver Board [I02]
 **version: 1.3**
 
 * Description:
