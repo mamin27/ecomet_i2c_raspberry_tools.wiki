@@ -1,4 +1,4 @@
-### Temperature & Humidity Driver Board
+### Temperature & Humidity Driver Board [I03]
 **version: 1.1**
 
 * Description:
