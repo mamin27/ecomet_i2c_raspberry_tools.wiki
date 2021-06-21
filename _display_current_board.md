@@ -1,4 +1,4 @@
-### Display IO and Current Driver Board
+### Display IO and Current Driver Board (I01)
 **version: 1.0**
 
 * Description:
