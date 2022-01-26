@@ -27,6 +27,6 @@
    * I2C line are voltage protected
    * Electromagnetic compatible (EMC)
 
-![fan_driver v1.3](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/i2c_pkg/platform_pkg/wiki/_i2c_boards/_fan_board/fan_driver.png)
+![fan_driver v1.3](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/images/wiki/_i2c_boards/_fan_board/fan_driver.png)
 
 [Picture Zoom](_fan_board_z)
