@@ -17,6 +17,6 @@
    * I2C line are voltage protected
    * Electromagnetic compatible (EMC)
 
-![display_current_driver v1.3](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/i2c_pkg/platform_pkg/wiki/_i2c_boards/_display_curr_board/display_current.png)
+![display_current_driver v1.3](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/images/wiki/_i2c_boards/_display_curr_board/display_current.png)
 
 [Picture Zoom](_display_current_z)
