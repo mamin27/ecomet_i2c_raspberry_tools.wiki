@@ -10,4 +10,4 @@
       * Address ports A0,A1,A2 (Hi-Mid Pin mark means TTL 1) 
       * Electromagnetic compatible (EMC)
 
-![temp_hmd_driver v1.1](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/i2c_pkg/platform_pkg/wiki/_i2c_boards/_temp_hmd_board/temp_hmd.png)
+![temp_hmd_driver v1.1](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/images/wiki/_i2c_boards/_temp_hmd_board/temp_hmd.png)
