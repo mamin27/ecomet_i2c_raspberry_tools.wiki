@@ -7,4 +7,5 @@
     * [temperature&humidity_driver](_temp_hmd_board)
     * [temperature&humidity&pressure_driver](_temp_hmd_pressure_board)
 
-* # [Old versions] (Old versions)
+  * ### [Old versions](_old_versions)
+    * [fan_driver](_fan_driver_old)
