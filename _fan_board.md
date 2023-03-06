@@ -1,6 +1,12 @@
-### Fan Driver Board [I02]
+### Fan Driver Board [I02] (#ecclima)
 **version: 1.5**
 (Modified 6.3.2023)
+
+[**Twitter link**](https://twitter.com/search?q=%23ecclima&src=typed_query)
+
+<a href="https://www.buymeacoffee.com/scQ8LwgTBt"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=&slug=scQ8LwgTBt&button_colour=5F7FFF&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00" /></a>
+
+[**Support #ecclima and I will support you with functional prototype**](https://www.buymeacoffee.com/scQ8LwgTBt/)
 
 * Description:
    * I2C driving FAN
