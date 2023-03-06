@@ -1,5 +1,5 @@
 ### Fan Driver Board [I02]
-**version: 1.3**
+**version: 1.5**
 
 * Description:
    * I2C driving FAN
@@ -27,6 +27,6 @@
    * I2C line are voltage protected
    * Electromagnetic compatible (EMC)
 
-![fan_driver v1.3](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/wiki/_i2c_boards/_fan_board/fan_driver.png)
+![fan_driver v1.3](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/wiki/_i2c_boards/_fan_board/fan_driver_v1.5.png)
 
 [Picture Zoom](_fan_board_z)
