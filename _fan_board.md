@@ -22,7 +22,7 @@
    * two I2C buses could be connected to the board at Ports J1 & J2
    * I2C communication ports:
       * Port J1,J2: short range port for short cable max length of network: 30cm (tested 20 cm)
-      * Port J3: wide range I2C port for long cable, max length of network is 25m (tested 3m)
+      * Port J3: wide range I2C port for long cable, max length of network is 25m (tested 3m)is
    * FAN port J4:
       * The board is designed for a 4 pin FAN managed by PWM and with a tachometer (sensor).
    * Alert pin of the EMC2301 chip on the board (also an ALERT LED diode)
@@ -31,5 +31,10 @@
    * Electromagnetic compatibility (EMC)
 
 ![fan_driver v1.3](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/wiki/_i2c_boards/_fan_board/fan_driver_v1.5.png)
+
+* Software:
+   * python3 library `pip3 install ecomet-i2c-sensors`
+   * linux GUI is [here](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/bin/emc2301)
+   * test python3 scripts are [here](https://github.com/mamin27/ecomet_i2c_raspberry_tools/tree/master/python_test_scripts/emc2301)
 
 [Picture Zoom](_fan_board_z)
