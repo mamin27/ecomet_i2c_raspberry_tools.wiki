@@ -36,5 +36,3 @@
    * python3 library `pip3 install ecomet-i2c-sensors`
    * linux GUI is [here](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/bin/emc2301)
    * test python3 scripts are [here](https://github.com/mamin27/ecomet_i2c_raspberry_tools/tree/master/python_test_scripts/emc2301)
-
-[Picture Zoom](_fan_board_z)
