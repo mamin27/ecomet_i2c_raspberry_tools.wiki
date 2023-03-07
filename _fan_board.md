@@ -35,4 +35,5 @@
 * Software:
    * python3 library `pip3 install ecomet-i2c-sensors`
    * linux GUI application is [here](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/bin/emc2301)
+   ![emc2301 GUI](https://github.com/mamin27/ecomet_i2c_raspberry_tools/blob/master/wiki/_i2c_boards/_fan_board/emc2301.png)
    * test python3 scripts are [here](https://github.com/mamin27/ecomet_i2c_raspberry_tools/tree/master/python_test_scripts/emc2301)
